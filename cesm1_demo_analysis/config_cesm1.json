@@ -1,0 +1,48 @@
+{
+  "model": "cesm1",
+  "city_loc": {
+    "lat": 40.015,
+    "lon": -105.2705
+  },
+  "l_component": "lnd",
+  "a_component": "atm",
+  "experiment": "RCP85",
+  "frequency": "daily",
+  "cam_ls": [
+    "TREFHT",
+    "TREFHTMX",
+    "FLNS",
+    "FSNS",
+    "PRECSC",
+    "PRECSL",
+    "PRECT",
+    "QBOT",
+    "UBOT",
+    "VBOT"
+  ],
+  "clm_ls": [
+    "TREFMXAV_U"
+  ],
+  "time_start": "2081-01-02",
+  "time_end": "2100-12-31",
+  "member_id": 2,
+  "estimator_list": [
+    "xgboost",
+    "rf",
+    "extra_tree"
+  ],
+  "time_budget": 60,
+  "features": [
+    "TREFHT",
+    "TREFHTMX",
+    "FLNS",
+    "FSNS",
+    "QBOT",
+    "UBOT",
+    "VBOT",
+    "PRSN"
+  ],
+  "label": [
+    "TREFMXAV_U"
+  ]
+}

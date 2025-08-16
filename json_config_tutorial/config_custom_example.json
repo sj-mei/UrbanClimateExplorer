@@ -1,0 +1,27 @@
+{
+    "model": "cesm1",
+    "urban_type": "hd",
+    "city_loc": {
+        "lat": 34.0522,
+        "lon": -118.2437
+    },
+    "experiment": "RCP85",
+    "frequency": "daily",
+    "time_start": "2090-01-01",
+    "time_end": "2099-12-31",
+    "member_id": [
+        5,
+        10,
+        15
+    ],
+    "time_budget": 120,
+    "features": [
+        "TREFHT",
+        "FLNS",
+        "FSNS",
+        "PRECT"
+    ],
+    "label": [
+        "TREFMXAV_U"
+    ]
+}

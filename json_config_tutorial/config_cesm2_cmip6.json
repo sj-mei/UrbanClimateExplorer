@@ -1,0 +1,53 @@
+{
+    "model": "cesm2",
+    "urban_type": "md",
+    "city_loc": {
+        "lat": 40.015,
+        "lon": -105.2705
+    },
+    "l_component": "lnd",
+    "a_component": "atm",
+    "experiment": "ssp370",
+    "frequency": "daily",
+    "cam_ls": [
+        "TREFHT",
+        "TREFHTMN",
+        "TREFHTMX",
+        "PSL",
+        "PRECC",
+        "PRECL",
+        "PRECSC",
+        "PRECSL"
+    ],
+    "clm_ls": [
+        "TREFMXAV"
+    ],
+    "forcing_variant": "cmip6",
+    "time_start": "2081-01-02",
+    "time_end": "2100-12-31",
+    "member_id": [
+        0
+    ],
+    "estimator_list": [
+        "extra_tree",
+        "xgboost",
+        "rf"
+    ],
+    "time_budget": 60,
+    "features": [
+        "pr",
+        "prsn",
+        "psl",
+        "tas",
+        "tasmax",
+        "tasmin"
+    ],
+    "label": [
+        "TREFMXAV"
+    ],
+    "CMIP6_url": "https://cmip6-pds.s3.amazonaws.com/pangeo-cmip6.json",
+    "activity_id": "ScenarioMIP",
+    "experiment_id": "ssp370",
+    "institution_id": "NOAA-GFDL",
+    "table_id": "day"
+}
